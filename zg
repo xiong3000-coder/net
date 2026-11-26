@@ -89,3 +89,8 @@ DOMAIN,om.mrp.139.com
 DOMAIN,yp-kfpt.cmic.site
 DOMAIN,mca.cmpay.com
 DOMAIN,da.mmarket.com
+# 2026-11-26 observed domestic application endpoints
+DOMAIN,www.workbuddy.ai
+DOMAIN,pull-m1.wxlivecdn.com
+DOMAIN,fgm.sq581.com
+DOMAIN,api.sq581.com
