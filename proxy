@@ -1,4 +1,4 @@
-# Shadowrocket proxy allowlist | v2026-11-29.2
+# Shadowrocket proxy allowlist | v2026-11-29.3
 # Domain and verified service IP rules only; PROXY assigned by parent RULE-SET.
 # Generic public services, not a raw export of personal browsing logs.
 # Shared cloud/CDN providers are not blanket-proxied; add verified exact service hosts.
@@ -1000,3 +1000,13 @@ DOMAIN,openai-api.arkoselabs.com
 DOMAIN,openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net
 DOMAIN,openaicomproductionae4b.blob.core.windows.net
 DOMAIN,production-openaicom-storage.azureedge.net
+
+# Puzzles & Survival / 37GAMES international services (2026-11-29)
+# Official game site and publisher: pnsofficial.com, 37games.com.
+# Publisher suffix also covers other 37GAMES international titles.
+# Exact resource host observed on https://jp.37games.com/ztmslg/; game-specific download link.
+# In-game socket endpoints and bare IPs require device logs; do not add shared CDN ranges.
+DOMAIN-SUFFIX,pnsofficial.com
+DOMAIN-SUFFIX,37games.com
+DOMAIN,abres.octlib.com
+DOMAIN,pns.onelink.me
